@@ -1,6 +1,8 @@
 # This is my 1st project 
 ## 🎮 Game Rules
 
+## 🎮 Game Rules
+
 1. **Starting Position:** The player (`P`) starts at the top-left corner of the 5×5 grid.
 
 2. **Goal:** Reach the goal (`G`) located at the bottom-right corner of the grid.
@@ -34,6 +36,9 @@
 | `#` | Obstacle |
 | `G` | Goal |
 | `.` | Empty Cell |
+
+### Objective
+Navigate through the grid, avoid randomly placed obstacles, and reach the goal to win the game!
 
 ### Objective
 Navigate through the grid, avoid randomly placed obstacles, and reach the goal to win the game!
