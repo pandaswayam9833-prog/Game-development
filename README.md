@@ -1,5 +1,4 @@
 # This is my 1st project 
-## 🎮 Game Rules
 
 ## 🎮 Game Rules
 
@@ -8,11 +7,12 @@
 2. **Goal:** Reach the goal (`G`) located at the bottom-right corner of the grid.
 
 3. **Player Movement:** Use the following keys to move the player:
-   - `W` – Move Up
-   - `S` – Move Down
-   - `A` – Move Left
-   - `D` – Move Right
-   - `Q` – Quit the Game
+| Key | Action |
+|-----|-----|
+|  A  | Move Left |
+|  D  | Move Right |
+| W / SPACE | Jump |
+|  Q  | Quit |
 
 4. **Grid Boundaries:** The player cannot move outside the 5×5 grid. Any illegal move will be rejected.
 
@@ -40,6 +40,29 @@
 ### Objective
 Navigate through the grid, avoid randomly placed obstacles, and reach the goal to win the game!
 
-### Objective
-Navigate through the grid, avoid randomly placed obstacles, and reach the goal to win the game!
+## 🚀 New Game Features
+
+### New Features
+
+- **Two Levels:** Two different levels loaded from external text files.
+- **Coin Collection:** Collect coins to earn 10 points each.
+- **Scoring System:** Tracks the player's total score across both levels.
+- **Level Progression:** Completing Level 1 automatically unlocks Level 2.
+- **Game State Management:** Includes Menu, Playing, Game Over and Win states.
+- **Restart System:** Allows players to restart the game.
+- **Automated Testing:** Includes four tests for collision, scoring, gravity and level loading.
+
+
+### Scoring System
+
+Each collected coin awards 10 points.
+
+The score is maintained when progressing from Level 1 to Level 2.
+
+### Level Files
+
+- `level1.txt` – First level layout.
+- `level2.txt` – Second level layout.
+
+Both levels are loaded dynamically when the game starts or progresses.
 
